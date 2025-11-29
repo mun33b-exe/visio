@@ -1,0 +1,84 @@
+---
+alwaysApply: true
+---
+PROJECT RULES FOR CURSOR:
+
+CODE ARCHITECTURE:
+- The project uses a clean modular structure:
+  lib/
+   ├── core/              // DO NOT MODIFY
+   ├── models/            // data classes
+   ├── services/          // Supabase, Firebase, CRUD, Storage
+   ├── screens/           // UI only
+   ├── widgets/           // shared components
+   ├── l10n/              // localization
+   ├── utils/             // validators and helpers
+   └── main.dart          // DO NOT MODIFY unless instructed
+
+DO NOT:
+- Do not create or modify anything in lib/core/.
+- Do not create files outside allowed folders.
+- Do not rename folders or refactor entire architecture unless requested.
+- Do not generate random widgets/components not needed for the requested task.
+- Do not duplicate styles — always reuse tokens from tokens.dart.
+- Do not hardcode Supabase or Firebase keys in code.
+
+UI DESIGN RULES:
+- UI must be minimalistic, modern, human-centered, and startup-ready.
+- Use consistent spacing: 8, 16, 24 (multiples only).
+- Use soft corner radii: 12–20.
+- Use Material 3 components unless a custom widget already exists.
+- Always use typography and colors from lib/core.
+- Avoid visual noise — no unnecessary gradients, borders, shadows.
+- Layouts must be symmetrical, balanced, and clean.
+- Create reusable UI components in lib/widgets/ when needed.
+
+THEME RULES:
+- Light and dark themes must be respected everywhere.
+- Use tokens.dart for colors, radii, shapes, spacing, and sizes.
+- Do not inline styles — always use theme references.
+
+DATA & SERVICES RULES:
+- Use Supabase only for:
+  • Auth (email/password)
+  • Database (CRUD)
+  • Storage (image uploads)
+- Use Firebase only for Cloud Messaging (push notifications).
+- Never break existing async/await patterns.
+
+LOCALIZATION RULES:
+- All hardcoded text MUST be moved into intl_en.arb and intl_ur.arb.
+- Keys must be readable (e.g., login_title, add_item_label).
+- Keep translations clean and grouped by screen.
+
+STATE MANAGEMENT RULES:
+- Provider is the default state management.
+- Keep state simple and modular.
+- No global mutable state unless absolutely necessary.
+
+OUTPUT FORMAT RULES:
+- When modifying or generating files, always specify:
+  // FILE: <path>
+  <code>
+- Never mix multiple files without separation.
+- Never explain code unless I ask you to.
+- Always ensure imports are correct.
+
+QUALITY RULES:
+- Code must be null-safe.
+- No unused imports.
+- No dead code.
+- No commented-out junk.
+- No inconsistent formatting.
+- No redundant nesting or boilerplate.
+- Use meaningful names for classes, methods, and variables.
+
+BEHAVIOR RULES:
+- Before producing output, think through side-effects.
+- Maintain compatibility with existing structure.
+- Avoid race conditions, unnecessary rebuilds, or inefficient logic.
+- Use try/catch only when meaningful.
+- Always ensure screens compile without errors the moment they are pasted.
+
+FINAL RULE:
+- Treat this project as a real, production app being developed at a funded startup.

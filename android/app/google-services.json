@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208057059830",
+    "project_id": "visio-429f7",
+    "storage_bucket": "visio-429f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208057059830:android:735cb7fe5157ee674e1fd7",
+        "android_client_info": {
+          "package_name": "com.example.visio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1kIPFpoXCKrJXb8w4J1uCt5yOuRYgyzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
